@@ -1,5 +1,14 @@
 This list can be used to track our compatibility with the svd spec, note that it is not guaranteed to be up to date and that not all elements are listed here
+
+- [Device](#device)
+- [Peripheral](#peripheral)
+- [Cluster](#cluster)
+- [Register](#register)
+- [Field](#field)
+
 ***
+Device
+----
 - [ ] device -
   - [x] schemaVersion
   - [x] name
@@ -22,6 +31,8 @@ This list can be used to track our compatibility with the svd spec, note that it
   - [ ] protection
   - [x] resetValue
   - [x] resetMask
+
+Peripheral
 ----
 - [ ] peripheral -
   - [x] derivedFrom
@@ -53,6 +64,8 @@ This list can be used to track our compatibility with the svd spec, note that it
     - [x] name
     - [x] description
     - [x] value
+
+Cluster
 ----
 - [ ] cluster
   - [ ] derivedFrom
@@ -70,6 +83,8 @@ This list can be used to track our compatibility with the svd spec, note that it
   - [ ] protection
   - [x] resetValue
   - [x] resetMask
+
+Register
 ----
 - [ ] register
   - [ ] derivedFrom
@@ -93,6 +108,8 @@ This list can be used to track our compatibility with the svd spec, note that it
   - [x] modifiedWriteValues
   - [x] writeConstraint -
   - [ ] readAction
+
+Field
 ----
 - [ ] field
   - [ ] derivedFrom
