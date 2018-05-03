@@ -1,0 +1,124 @@
+This list can be used to track our compatibility with the svd spec, note that it is not guaranteed to be up to date and that not all elements are listed here
+***
+- [ ] device -
+  - [x] schemaVersion
+  - [x] name
+  - [x] version
+  - [x] description
+  - [x] addressUnitBits
+  - [ ] cpu -
+      - [x] name
+      - [x] revision
+      - [x] endian
+      - [x] mpuPresent
+      - [x] fpuPresent
+      - [ ] fpuDP
+      - [x] nvicPrioBits
+      - [x] vendorSystickConfig
+  - [x] addressUnitBits
+  - [x] width
+  - [x] size
+  - [x] access
+  - [ ] protection
+  - [x] resetValue
+  - [x] resetMask
+----
+- [ ] peripheral -
+  - [x] derivedFrom
+  - [x] dim
+  - [x] dimIncrement
+  - [x] dimIndex
+  - [ ] dimName
+  - [ ] dimArrayIndex -
+  - [x] name
+  - [x] version
+  - [x] description
+  - [ ] alternatePeripheral
+  - [x] groupName
+  - [ ] prependToName
+  - [ ] appendToName
+  - [ ] headerStructName
+  - [x] baseAddress
+  - [ ] size
+  - [ ] access
+  - [ ] protection
+  - [ ] resetValue
+  - [ ] resetMask
+  - [ ] addressBlock -
+    - [x] offset
+    - [x] size
+    - [x] usage
+    - [ ] protection
+  - [x] interrupt -
+    - [x] name
+    - [x] description
+    - [x] value
+----
+- [ ] cluster
+  - [ ] derivedFrom
+  - [x] dim
+  - [x] dimIncrement
+  - [x] dimIndex
+  - [ ] dimArrayIndex -
+  - [x] name
+  - [x] description
+  - [ ] alternateCluster
+  - [x] headerStructName
+  - [x] addressOffset
+  - [x] size
+  - [x] access
+  - [ ] protection
+  - [x] resetValue
+  - [x] resetMask
+----
+- [ ] register
+  - [ ] derivedFrom
+  - [x] dim
+  - [x] dimIncrement
+  - [x] dimIndex
+  - [ ] dimName
+  - [ ] dimArrayIndex -
+  - [x] name
+  - [ ] displayName
+  - [x] description
+  - [ ] alternateGroup
+  - [ ] alternateRegister
+  - [x] addressOffset
+  - [x] size
+  - [x] access
+  - [ ] protection
+  - [x] resetValue
+  - [x] resetMask
+  - [ ] dataType
+  - [x] modifiedWriteValues
+  - [x] writeConstraint -
+  - [ ] readAction
+----
+- [ ] field
+  - [ ] derivedFrom
+  - [ ] dim
+  - [ ] dimIncrement
+  - [ ] dimIndex
+  - [ ] dimName
+  - [ ] dimArrayIndex -
+  - [x] name
+  - [x] description
+  - [x] "bit range"
+    - [x] bitOffset
+    - [x] bitWidth
+    - [x] lsb
+    - [x] msb
+    - [x] bitRange
+  - [x] access -
+  - [x] modifiedWriteValues
+  - [x] writeConstraint -
+  - [ ] readAction
+  - [x] enumeratedValues
+    - [x] derivedFrom
+    - [x] name
+    - [x] usage
+    - [x] enumeratedValue
+      - [x] name
+      - [x] description
+      - [x] value
+      - [x] isDefault
