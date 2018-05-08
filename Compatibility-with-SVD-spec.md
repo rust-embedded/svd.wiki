@@ -39,7 +39,6 @@ Peripheral
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
-  - [ ] dimName
   - [ ] dimArrayIndex -
   - [x] name
   - [x] version
@@ -72,6 +71,7 @@ Cluster
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
+  - [ ] dimName
   - [ ] dimArrayIndex -
   - [x] name
   - [x] description
@@ -91,7 +91,6 @@ Register
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
-  - [ ] dimName
   - [ ] dimArrayIndex -
   - [x] name
   - [ ] displayName
@@ -116,7 +115,6 @@ Field
   - [ ] dim
   - [ ] dimIncrement
   - [ ] dimIndex
-  - [ ] dimName
   - [ ] dimArrayIndex -
   - [x] name
   - [x] description
