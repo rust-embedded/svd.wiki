@@ -87,7 +87,7 @@ Cluster
 Register
 ----
 - [ ] register
-  - [ ] derivedFrom
+  - [x] derivedFrom
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
