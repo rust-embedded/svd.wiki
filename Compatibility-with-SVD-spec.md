@@ -28,7 +28,7 @@ Device
   - [x] width
   - [x] size
   - [x] access
-  - [ ] protection
+  - [x] protection
   - [x] resetValue
   - [x] resetMask
 
@@ -51,14 +51,14 @@ Peripheral
   - [x] baseAddress
   - [x] size
   - [x] access
-  - [ ] protection
+  - [x] protection
   - [x] resetValue
   - [x] resetMask
   - [ ] addressBlock -
     - [x] offset
     - [x] size
     - [x] usage
-    - [ ] protection
+    - [x] protection
   - [x] interrupt -
     - [x] name
     - [x] description
@@ -80,7 +80,7 @@ Cluster
   - [x] addressOffset
   - [x] size
   - [x] access
-  - [ ] protection
+  - [x] protection
   - [x] resetValue
   - [x] resetMask
 
@@ -100,7 +100,7 @@ Register
   - [x] addressOffset
   - [x] size
   - [x] access
-  - [ ] protection
+  - [x] protection
   - [x] resetValue
   - [x] resetMask
   - [ ] dataType
