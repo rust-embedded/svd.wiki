@@ -67,7 +67,7 @@ Peripheral
 Cluster
 ----
 - [ ] cluster
-  - [ ] derivedFrom
+  - [x] derivedFrom
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
@@ -93,10 +93,10 @@ Register
   - [x] dimIndex
   - [ ] dimArrayIndex -
   - [x] name
-  - [ ] displayName
+  - [x] displayName
   - [x] description
-  - [ ] alternateGroup
-  - [ ] alternateRegister
+  - [x] alternateGroup
+  - [x] alternateRegister
   - [x] addressOffset
   - [x] size
   - [x] access
@@ -106,15 +106,15 @@ Register
   - [ ] dataType
   - [x] modifiedWriteValues
   - [x] writeConstraint -
-  - [ ] readAction
+  - [x] readAction
 
 Field
 ----
 - [ ] field
-  - [ ] derivedFrom
-  - [ ] dim
-  - [ ] dimIncrement
-  - [ ] dimIndex
+  - [x] derivedFrom
+  - [x] dim
+  - [x] dimIncrement
+  - [x] dimIndex
   - [ ] dimArrayIndex -
   - [x] name
   - [x] description
@@ -127,7 +127,7 @@ Field
   - [x] access -
   - [x] modifiedWriteValues
   - [x] writeConstraint -
-  - [ ] readAction
+  - [x] readAction
   - [x] enumeratedValues
     - [x] derivedFrom
     - [x] name
