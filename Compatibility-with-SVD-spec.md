@@ -43,11 +43,11 @@ Peripheral
   - [x] name
   - [x] version
   - [x] description
-  - [ ] alternatePeripheral
+  - [x] alternatePeripheral
   - [x] groupName
-  - [ ] prependToName
-  - [ ] appendToName
-  - [ ] headerStructName
+  - [x] prependToName
+  - [x] appendToName
+  - [x] headerStructName
   - [x] baseAddress
   - [x] size
   - [x] access
@@ -75,7 +75,7 @@ Cluster
   - [ ] dimArrayIndex -
   - [x] name
   - [x] description
-  - [ ] alternateCluster
+  - [x] alternateCluster
   - [x] headerStructName
   - [x] addressOffset
   - [x] size
