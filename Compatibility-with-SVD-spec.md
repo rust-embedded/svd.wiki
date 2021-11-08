@@ -49,11 +49,11 @@ Peripheral
   - [ ] appendToName
   - [ ] headerStructName
   - [x] baseAddress
-  - [ ] size
-  - [ ] access
+  - [x] size
+  - [x] access
   - [ ] protection
-  - [ ] resetValue
-  - [ ] resetMask
+  - [x] resetValue
+  - [x] resetMask
   - [ ] addressBlock -
     - [x] offset
     - [x] size
