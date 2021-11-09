@@ -34,7 +34,7 @@ Device
 
 Peripheral
 ----
-- [ ] peripheral -
+- [x] peripheral -
   - [x] derivedFrom
   - [x] dim
   - [x] dimIncrement
@@ -55,7 +55,7 @@ Peripheral
   - [x] protection
   - [x] resetValue
   - [x] resetMask
-  - [ ] addressBlock -
+  - [x] addressBlock -
     - [x] offset
     - [x] size
     - [x] usage
