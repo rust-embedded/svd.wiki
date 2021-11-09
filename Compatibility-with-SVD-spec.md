@@ -39,7 +39,8 @@ Peripheral
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
-  - [ ] dimArrayIndex -
+  - [x] dimName
+  - [x] dimArrayIndex -
   - [x] name
   - [x] version
   - [x] description
@@ -66,13 +67,13 @@ Peripheral
 
 Cluster
 ----
-- [ ] cluster
+- [x] cluster
   - [x] derivedFrom
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
-  - [ ] dimName
-  - [ ] dimArrayIndex -
+  - [x] dimName
+  - [x] dimArrayIndex -
   - [x] name
   - [x] description
   - [x] alternateCluster
@@ -91,7 +92,8 @@ Register
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
-  - [ ] dimArrayIndex -
+  - [x] dimName
+  - [x] dimArrayIndex -
   - [x] name
   - [x] displayName
   - [x] description
@@ -110,12 +112,13 @@ Register
 
 Field
 ----
-- [ ] field
+- [x] field
   - [x] derivedFrom
   - [x] dim
   - [x] dimIncrement
   - [x] dimIndex
-  - [ ] dimArrayIndex -
+  - [x] dimName
+  - [x] dimArrayIndex -
   - [x] name
   - [x] description
   - [x] "bit range"
