@@ -34,7 +34,7 @@ Device
 
 Peripheral
 ----
-- [ ] peripheral -
+- [x] peripheral -
   - [x] derivedFrom
   - [x] dim
   - [x] dimIncrement
@@ -60,7 +60,7 @@ Peripheral
     - [x] size
     - [x] usage
     - [x] protection
-  - [ ] interrupt -
+  - [x] interrupt -
     - [x] name
     - [x] description
     - [x] value
