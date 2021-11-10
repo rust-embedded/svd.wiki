@@ -21,7 +21,7 @@ Device
       - [x] endian
       - [x] mpuPresent
       - [x] fpuPresent
-      - [ ] fpuDP
+      - [x] fpuDP
       - [x] nvicPrioBits
       - [x] vendorSystickConfig
   - [x] addressUnitBits
